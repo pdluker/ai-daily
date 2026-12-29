@@ -49,11 +49,11 @@ const SITE = {
 
 const SHOW = {
   title: 'AI Daily Recap',
-  subtitle: 'Five minutes, every Monday, Wednesday and Friday: everything that mattered in AI since last time.',
+  subtitle: 'Three to four minutes, every Monday, Wednesday and Friday: everything that mattered in AI since last time.',
   description:
     'Every Monday, Wednesday and Friday, Paul Luker walks through the AI news that actually mattered ' +
-    'since the last episode: new models, launches, research, money, and policy. About five ' +
-    'minutes. Built from the daily editions at ai.stluker.com; scripted with AI and read in ' +
+    'since the last episode: new models, launches, research, money, and policy. Three to ' +
+    'four minutes. Built from the daily editions at ai.stluker.com; scripted with AI and read in ' +
     "Paul's own cloned voice. Part of the stluker.com network.",
   author: 'Paul Luker',
   email: 'pdluker@gmail.com',
@@ -377,7 +377,7 @@ ${rule}
 ${stories}
 <tr><td style="padding:30px 32px 0">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border:1px solid ${E.line};padding:14px 18px;font-family:${E.sans};font-size:14px;line-height:22px;color:${E.ink}">
-    <b>Prefer to listen?</b> ${esc(SHOW.title)} covers all of this in about five minutes every Monday, Wednesday and Friday. <a href="${SITE.url}/podcast" style="color:${E.accent};text-decoration:none">Listen or subscribe &rarr;</a>
+    <b>Prefer to listen?</b> ${esc(SHOW.title)} covers the biggest stories in three to four minutes every Monday, Wednesday and Friday. <a href="${SITE.url}/podcast" style="color:${E.accent};text-decoration:none">Listen or subscribe &rarr;</a>
   </td></tr></table>
 </td></tr>
 <tr><td style="padding:28px 32px 30px;font-family:${E.sans};font-size:12px;line-height:19px;color:${E.muted}">
